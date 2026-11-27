@@ -1,0 +1,19 @@
+{
+  "protocol_id": "nli-c3-automation-macrof1-v15",
+  "smoke": false,
+  "records": 3753,
+  "epochs": 8,
+  "training_loss_by_epoch": [
+    0.7745905223679035,
+    0.6486993287472015,
+    0.5362833635287082,
+    0.42195129901804823,
+    0.3408722659057759,
+    0.28547735100096844,
+    0.25085642076236137,
+    0.227923212929609
+  ],
+  "metrics": "not_computed_final_generalization_requires_new_frozen_test",
+  "test_accessed": false,
+  "runtime_seconds": 491.542
+}

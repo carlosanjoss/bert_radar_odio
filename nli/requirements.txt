@@ -1,0 +1,9 @@
+torch>=2.4
+transformers>=5.17,<6
+tokenizers
+safetensors
+huggingface_hub
+numpy
+psycopg2-binary>=2.9
+python-dotenv
+tqdm

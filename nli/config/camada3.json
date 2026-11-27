@@ -1,0 +1,13 @@
+{
+  "layer": 3,
+  "task": "ordinal_single_label",
+  "artifact_dir": "artifacts/camada3",
+  "protocol_id": "nli-c3-automation-macrof1-v15",
+  "labels": ["N1", "N2", "N3", "N4", "N5"],
+  "confidence_threshold": 0.35,
+  "auto_accept_labels": ["N1", "N2", "N3"],
+  "always_review_labels": ["N4", "N5"],
+  "deployment_status": "guarded_internal_use_only",
+  "full_automation": false,
+  "evidence_note": "Retrospective OOF precision for automatic decisions was 0.5393; do not treat this as an independent final test."
+}

@@ -1,0 +1,53 @@
+{
+  "protocol_sha256": "4ef4bbde6ffefa72be43adba78b504737bfc89fe612ca76dd8ed579918d16403",
+  "runner_sha256": "ef046889aea2a6b17216e5ec84388b41e92b9b65484304f144a3988c6838e1b4",
+  "inputs": [
+    {
+      "file": "development.jsonl",
+      "sha256": "f77e864115e8c661435b2ee1912f971c5a03f6f3d8decaeb10c223d66ad62572"
+    },
+    {
+      "file": "validation.jsonl",
+      "sha256": "e296ee5319740f936873d9dd55f84aace9bfc93c95ce224c11b5a460c1470dab"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "automation_config.json",
+      "sha256": "bfbbc449b0850fbdaa2a0229ac59074a3a4273d41e13c03e92c45812f171a214"
+    },
+    {
+      "file": "automation_infer.py",
+      "sha256": "330e6c11ffa5f9547bd9f3306b2b15a544cb683f0ef381fce9c6976885a7bb7d"
+    },
+    {
+      "file": "encoder_config/config.json",
+      "sha256": "06a6d94705d489b2fa97c0c95d81b885df6dfe33e7c10bf3fdc7c9e97f8276a1"
+    },
+    {
+      "file": "final_train_runner.py",
+      "sha256": "ef046889aea2a6b17216e5ec84388b41e92b9b65484304f144a3988c6838e1b4"
+    },
+    {
+      "file": "model.pt",
+      "sha256": "1f6e6f75e3e38f8025e35ae9c6134b2fcf682c7107c8c58dedbd81ce291f1a8d"
+    },
+    {
+      "file": "requirements.txt",
+      "sha256": "97f8facf76fceaa17a8d3d87bc34a0a03a4b06cfaa9cf43164653022674f8aeb"
+    },
+    {
+      "file": "tokenizer/tokenizer.json",
+      "sha256": "6a67da7b648f606cf106131b41726d52a9ebfd3c7e22480f8229ec874e3c23e2"
+    },
+    {
+      "file": "tokenizer/tokenizer_config.json",
+      "sha256": "b02fae068823e57bbd4ad99e8752680b75246b18a50275f981f7008db70bc20b"
+    },
+    {
+      "file": "training_summary.json",
+      "sha256": "03942373a3666fb4c63766a3034cbdde45b902c437e6a3721f05ceeafb4f11d4"
+    }
+  ],
+  "test_accessed": false
+}

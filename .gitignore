@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Runtime output
+logs/
+**/logs/
+*.log
+
+# Generated datasets and exports
+exports/
+**/exports/
+*.csv
+*.parquet
+
+# Large model artifacts
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

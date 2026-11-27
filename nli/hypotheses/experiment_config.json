@@ -1,0 +1,115 @@
+{
+  "experiment_id": "nli-zero-shot-devval-v2",
+  "hypothesis_set_id": "nli-hypotheses-v2",
+  "allowed_splits": [
+    "development",
+    "validation"
+  ],
+  "forbidden_split_patterns": [
+    "test",
+    "frozen"
+  ],
+  "models": [
+    {
+      "key": "mdeberta_base",
+      "model_id": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+      "revision": "main",
+      "recommended_batch_size": 8,
+      "role": "baseline_v1"
+    },
+    {
+      "key": "mdeberta_2mil7",
+      "model_id": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+      "revision": "main",
+      "recommended_batch_size": 8,
+      "role": "portuguese_multilingual_training"
+    },
+    {
+      "key": "xlmr_large",
+      "model_id": "joeddav/xlm-roberta-large-xnli",
+      "revision": "main",
+      "recommended_batch_size": 1,
+      "role": "large_architecture_baseline"
+    },
+    {
+      "key": "minilm_l12",
+      "model_id": "MoritzLaurer/multilingual-MiniLMv2-L12-mnli-xnli",
+      "revision": "main",
+      "recommended_batch_size": 32,
+      "role": "resource_efficient_distilled_reference"
+    }
+  ],
+  "inference": {
+    "max_length": 512,
+    "truncation": "only_first",
+    "use_safetensors": true,
+    "deterministic": true,
+    "seed": 20261022
+  },
+  "candidate_rules": {
+    "aggregations": [
+      "mean",
+      "median",
+      "min",
+      "max"
+    ],
+    "positive_template_sets": [
+      "all",
+      "p1",
+      "p2",
+      "p3"
+    ],
+    "contrastive_penalties": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "layer3": {
+      "minimum_top_scores": [
+        -0.1,
+        0.0,
+        0.1,
+        0.2
+      ],
+      "minimum_top_gaps": [
+        0.0,
+        0.05,
+        0.1
+      ],
+      "maximum_paraphrase_std": [
+        0.15,
+        0.25,
+        1.0
+      ],
+      "ordinal_inconsistency_actions": [
+        "ignore",
+        "abstain"
+      ]
+    },
+    "layer4": {
+      "thresholds": [
+        -0.2,
+        -0.1,
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4
+      ],
+      "uncertainty_bands": [
+        0.0,
+        0.05,
+        0.1
+      ],
+      "maximum_paraphrase_std": [
+        0.15,
+        0.25,
+        1.0
+      ]
+    }
+  },
+  "selection": {
+    "status": "diagnostic_candidates_only",
+    "final_selection_procedure": "nested_grouped_cross_validation_to_be_versioned_after_inference"
+  }
+}

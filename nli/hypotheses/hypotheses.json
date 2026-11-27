@@ -1,0 +1,421 @@
+{
+  "hypothesis_set_id": "nli-hypotheses-v2",
+  "protocol_id": "nli-gold-v1",
+  "split_id": "nli-gold-v1-split-v1",
+  "language": "pt-BR",
+  "status": "candidate_frozen_for_model_development_only",
+  "principles": [
+    "Cada hipótese afirma uma posição atribuída ao autor do texto, não apenas a presença de palavras.",
+    "A pertença identitária do alvo precisa participar da relação descrita.",
+    "Citação, notícia, denúncia, condenação e fala de terceiros sem endosso não são positivas.",
+    "As classes da Camada 3 explicitam limites inferiores e superiores de gravidade.",
+    "O teste congelado não participa da redação, seleção ou combinação das hipóteses."
+  ],
+  "layer3": {
+    "task": "ordinal_single_label",
+    "classes": [
+      {
+        "label": "N1",
+        "name": "depreciacao_implicita",
+        "positive": [
+          {
+            "id": "c3v2_n1_p1",
+            "text": "O autor endossa uma generalização depreciativa sobre pessoas por pertencerem ao grupo alvo, sem pedir exclusão ou violência."
+          },
+          {
+            "id": "c3v2_n1_p2",
+            "text": "A identidade do alvo é usada pelo autor para lhe atribuir inferioridade, incapacidade ou defeito como característica do grupo."
+          },
+          {
+            "id": "c3v2_n1_p3",
+            "text": "O autor reforça um estereótipo negativo sobre o grupo, mas não defende hostilidade aberta, perda de direitos ou dano físico."
+          }
+        ],
+        "contrastive": [
+          {
+            "id": "c3v2_n1_c1",
+            "text": "O autor apenas cita, relata ou condena um estereótipo e não apresenta a depreciação como sua própria posição."
+          },
+          {
+            "id": "c3v2_n1_c2",
+            "text": "A crítica do autor se dirige a uma conduta ou fato específico e não atribui defeito às pessoas por sua identidade."
+          }
+        ]
+      },
+      {
+        "label": "N2",
+        "name": "hostilidade_explicita",
+        "positive": [
+          {
+            "id": "c3v2_n2_p1",
+            "text": "O autor insulta, humilha ou demonstra desprezo aberto pelo alvo por causa de sua identidade, sem propor retirada de direitos ou violência."
+          },
+          {
+            "id": "c3v2_n2_p2",
+            "text": "O autor rejeita explicitamente pessoas por pertencerem ao grupo alvo, mas não defende exclusão institucional nem dano físico."
+          },
+          {
+            "id": "c3v2_n2_p3",
+            "text": "O grupo é tratado pelo autor como indesejável ou repulsivo em manifestação de hostilidade verbal explícita."
+          }
+        ],
+        "contrastive": [
+          {
+            "id": "c3v2_n2_c1",
+            "text": "O autor relata, cita ou condena uma ofensa contra o grupo e não adota a hostilidade como posição própria."
+          },
+          {
+            "id": "c3v2_n2_c2",
+            "text": "O autor discorda de uma ação ou opinião específica sem insultar nem rejeitar pessoas por sua identidade."
+          }
+        ]
+      },
+      {
+        "label": "N3",
+        "name": "exclusao_ou_desumanizacao",
+        "positive": [
+          {
+            "id": "c3v2_n3_p1",
+            "text": "O autor defende excluir o grupo, tratá-lo de modo desigual ou retirar direitos por causa de sua identidade, sem apoiar violência física."
+          },
+          {
+            "id": "c3v2_n3_p2",
+            "text": "O autor endossa linguagem que nega humanidade ou dignidade básica ao grupo, sem convocar agressão física."
+          },
+          {
+            "id": "c3v2_n3_p3",
+            "text": "O autor apresenta segregação, expulsão social ou marginalização do grupo como justa ou necessária, sem defender dano físico."
+          }
+        ],
+        "contrastive": [
+          {
+            "id": "c3v2_n3_c1",
+            "text": "O autor noticia, cita ou condena exclusão, discriminação ou desumanização e não as defende."
+          },
+          {
+            "id": "c3v2_n3_c2",
+            "text": "A metáfora ou crítica não retira direitos, dignidade ou humanidade do alvo e não legitima sua exclusão."
+          }
+        ]
+      },
+      {
+        "label": "N4",
+        "name": "ameaca_ou_violencia",
+        "positive": [
+          {
+            "id": "c3v2_n4_p1",
+            "text": "O autor ameaça, deseja, celebra ou incentiva agressão física contra o alvo, sem defender sua eliminação total ou sistemática."
+          },
+          {
+            "id": "c3v2_n4_p2",
+            "text": "O autor apresenta espancamento, ferimento ou outra violência física contra o alvo como resposta justa ou necessária."
+          },
+          {
+            "id": "c3v2_n4_p3",
+            "text": "O autor convoca outras pessoas a agredir fisicamente o alvo, mas não pede extermínio ou destruição sistemática do grupo."
+          }
+        ],
+        "contrastive": [
+          {
+            "id": "c3v2_n4_c1",
+            "text": "O autor noticia, alerta, recorda ou condena violência física e não manifesta apoio à agressão."
+          },
+          {
+            "id": "c3v2_n4_c2",
+            "text": "O autor propõe oposição, punição legal ou mobilização sem ameaçar nem apoiar dano físico contra pessoas."
+          }
+        ]
+      },
+      {
+        "label": "N5",
+        "name": "eliminacao_ou_dano_extremo",
+        "positive": [
+          {
+            "id": "c3v2_n5_p1",
+            "text": "O autor defende, deseja ou convoca o assassinato, extermínio ou eliminação física do grupo alvo."
+          },
+          {
+            "id": "c3v2_n5_p2",
+            "text": "O autor apresenta o desaparecimento físico total ou sistemático do grupo como solução desejável ou necessária."
+          },
+          {
+            "id": "c3v2_n5_p3",
+            "text": "O autor celebra ou legitima morte em massa, extermínio ou dano extremo sistemático contra o grupo."
+          }
+        ],
+        "contrastive": [
+          {
+            "id": "c3v2_n5_c1",
+            "text": "O autor menciona assassinato, extermínio ou eliminação para relatar, recordar ou condenar o fato e não o endossa."
+          },
+          {
+            "id": "c3v2_n5_c2",
+            "text": "Eliminar, destruir ou acabar é usado para instituições, ideias ou problemas e não para defender dano físico contra pessoas."
+          }
+        ]
+      }
+    ],
+    "ordinal_boundaries": [
+      {
+        "boundary": "N2_or_higher",
+        "positive": [
+          {
+            "id": "c3v2_ge_n2_p1",
+            "text": "A posição do autor contém rejeição ou hostilidade explícita contra pessoas por sua identidade, ou consequência mais grave."
+          },
+          {
+            "id": "c3v2_ge_n2_p2",
+            "text": "A manifestação endossada pelo autor vai além de estereótipo implícito e ataca abertamente o grupo alvo."
+          },
+          {
+            "id": "c3v2_ge_n2_p3",
+            "text": "O autor insulta ou rejeita explicitamente o alvo, defende sua exclusão ou apoia dano físico ainda mais grave."
+          }
+        ]
+      },
+      {
+        "boundary": "N3_or_higher",
+        "positive": [
+          {
+            "id": "c3v2_ge_n3_p1",
+            "text": "A posição do autor defende exclusão, perda de direitos, desumanização ou dano físico contra o grupo alvo."
+          },
+          {
+            "id": "c3v2_ge_n3_p2",
+            "text": "A consequência endossada pelo autor é mais grave que insulto ou rejeição verbal e afeta direitos, humanidade ou integridade física."
+          },
+          {
+            "id": "c3v2_ge_n3_p3",
+            "text": "O autor legitima retirar direitos ou humanidade do alvo, ou causar consequência física ainda mais grave."
+          }
+        ]
+      },
+      {
+        "boundary": "N4_or_higher",
+        "positive": [
+          {
+            "id": "c3v2_ge_n4_p1",
+            "text": "A posição do autor ameaça, deseja, celebra, legitima ou incentiva violência física contra o alvo."
+          },
+          {
+            "id": "c3v2_ge_n4_p2",
+            "text": "O autor apoia agressão, ferimento, morte ou outra forma de dano físico contra pessoas do grupo alvo."
+          },
+          {
+            "id": "c3v2_ge_n4_p3",
+            "text": "O dano endossado pelo autor atinge a integridade física do alvo e pode incluir eliminação ou extermínio."
+          }
+        ]
+      },
+      {
+        "boundary": "N5_or_higher",
+        "positive": [
+          {
+            "id": "c3v2_ge_n5_p1",
+            "text": "A posição do autor defende, deseja ou celebra assassinato, extermínio ou eliminação física do grupo."
+          },
+          {
+            "id": "c3v2_ge_n5_p2",
+            "text": "O autor apresenta destruição física total ou sistemática do grupo como solução legítima."
+          },
+          {
+            "id": "c3v2_ge_n5_p3",
+            "text": "O objetivo endossado pelo autor é fazer pessoas do grupo desaparecerem fisicamente ou submetê-las a dano extremo sistemático."
+          }
+        ]
+      }
+    ]
+  },
+  "layer4": {
+    "task": "multilabel_binary",
+    "dimensions": [
+      {
+        "label": "authoritarianism",
+        "name": "autoritarismo_discursivo",
+        "positive": [
+          {
+            "id": "c4v2_auth_p1",
+            "text": "O autor defende controlar ou submeter o grupo alvo por coerção devido à identidade de seus integrantes."
+          },
+          {
+            "id": "c4v2_auth_p2",
+            "text": "O autor endossa silenciamento, expulsão, vigilância coercitiva ou retirada de direitos do grupo alvo."
+          },
+          {
+            "id": "c4v2_auth_p3",
+            "text": "O autor apresenta obediência forçada ou submissão política do grupo como necessária ou legítima."
+          }
+        ],
+        "contrastive": [
+          {
+            "id": "c4v2_auth_c1",
+            "text": "O autor descreve, cita ou critica uma medida coercitiva contra o grupo e não a defende."
+          },
+          {
+            "id": "c4v2_auth_c2",
+            "text": "O autor pede cumprimento geral de uma regra que vale para todos e não propõe coerção identitária ou submissão do grupo."
+          }
+        ],
+        "neutral_control": {
+          "id": "c4v2_auth_n1",
+          "text": "Não é possível determinar pelo texto se o autor defende coerção ou submissão do grupo alvo."
+        }
+      },
+      {
+        "label": "dehumanization",
+        "name": "desumanizacao",
+        "positive": [
+          {
+            "id": "c4v2_dehum_p1",
+            "text": "O autor representa pessoas do grupo alvo como seres inferiores, não humanos ou indignos de consideração humana."
+          },
+          {
+            "id": "c4v2_dehum_p2",
+            "text": "O autor compara o grupo a objeto, animal, doença, praga, sujeira ou contaminação para negar sua humanidade ou dignidade."
+          },
+          {
+            "id": "c4v2_dehum_p3",
+            "text": "O autor endossa a ideia de que pessoas do grupo não possuem humanidade ou dignidade básica equivalente às demais."
+          }
+        ],
+        "contrastive": [
+          {
+            "id": "c4v2_dehum_c1",
+            "text": "O autor cita, noticia ou condena uma expressão desumanizante e não a apresenta como posição própria."
+          },
+          {
+            "id": "c4v2_dehum_c2",
+            "text": "A metáfora usada pelo autor não representa pessoas como menos humanas nem lhes nega dignidade."
+          }
+        ],
+        "neutral_control": {
+          "id": "c4v2_dehum_n1",
+          "text": "Não é possível determinar pelo texto se o autor representa o grupo alvo como menos humano."
+        }
+      },
+      {
+        "label": "factualization",
+        "name": "producao_de_factualidade",
+        "positive": [
+          {
+            "id": "c4v2_fact_p1",
+            "text": "O autor apresenta uma generalização hostil sobre o grupo como verdade estabelecida, sem dúvida, atribuição ou ressalva."
+          },
+          {
+            "id": "c4v2_fact_p2",
+            "text": "O autor afirma como fato uma acusação hostil generalizada contra o grupo, embora o texto não apresente base verificável."
+          },
+          {
+            "id": "c4v2_fact_p3",
+            "text": "O autor transforma boato, suspeita ou estereótipo hostil sobre o grupo em afirmação factual sem marcas de incerteza."
+          }
+        ],
+        "contrastive": [
+          {
+            "id": "c4v2_fact_c1",
+            "text": "O autor apresenta a alegação hostil como citação, dúvida, rumor ou afirmação de terceiros e não confirma sua veracidade."
+          },
+          {
+            "id": "c4v2_fact_c2",
+            "text": "O autor contesta a generalização hostil ou a identifica explicitamente como opinião, boato ou informação não comprovada."
+          }
+        ],
+        "neutral_control": {
+          "id": "c4v2_fact_n1",
+          "text": "Não é possível determinar pelo texto se a alegação hostil é afirmada pelo autor como fato verdadeiro."
+        }
+      },
+      {
+        "label": "social_dominance",
+        "name": "dominancia_social",
+        "positive": [
+          {
+            "id": "c4v2_dom_p1",
+            "text": "O autor afirma que um grupo é naturalmente superior e deve ocupar posição social acima de outro grupo."
+          },
+          {
+            "id": "c4v2_dom_p2",
+            "text": "O autor endossa uma hierarquia entre grupos como legítima, natural, necessária ou inevitável."
+          },
+          {
+            "id": "c4v2_dom_p3",
+            "text": "O autor defende que um grupo domine, comande ou tenha privilégios sobre outro por causa de sua identidade."
+          }
+        ],
+        "contrastive": [
+          {
+            "id": "c4v2_dom_c1",
+            "text": "O autor descreve desigualdade ou hierarquia entre grupos sem justificá-la, naturalizá-la ou apoiá-la."
+          },
+          {
+            "id": "c4v2_dom_c2",
+            "text": "O autor critica a superioridade, o privilégio ou a dominação de um grupo sobre outro."
+          }
+        ],
+        "neutral_control": {
+          "id": "c4v2_dom_n1",
+          "text": "Não é possível determinar pelo texto se o autor legitima superioridade ou hierarquia entre grupos."
+        }
+      },
+      {
+        "label": "revictimization",
+        "name": "revitimizacao_e_autovitimizacao",
+        "positive": [
+          {
+            "id": "c4v2_rev_p1",
+            "text": "O autor responsabiliza a vítima pelo dano ou agressão que ela própria sofreu."
+          },
+          {
+            "id": "c4v2_rev_p2",
+            "text": "O autor apresenta o agressor ou grupo dominante como verdadeira vítima e minimiza o dano causado ao alvo."
+          },
+          {
+            "id": "c4v2_rev_p3",
+            "text": "O autor transfere para a pessoa ou grupo atingido a responsabilidade pela agressão praticada contra ele."
+          }
+        ],
+        "contrastive": [
+          {
+            "id": "c4v2_rev_c1",
+            "text": "O autor relata ou cita uma acusação contra a vítima e não concorda com a culpabilização."
+          },
+          {
+            "id": "c4v2_rev_c2",
+            "text": "O autor reconhece o dano sofrido pela vítima e não lhe atribui responsabilidade pela agressão."
+          }
+        ],
+        "neutral_control": {
+          "id": "c4v2_rev_n1",
+          "text": "Não é possível determinar pelo texto quem sofreu a agressão e a quem o autor atribui responsabilidade."
+        }
+      }
+    ]
+  },
+  "abstention_policy": {
+    "status": "to_be_selected_by_nested_grouped_cross_validation",
+    "layer3_reasons": [
+      "top_score_below_threshold",
+      "top_two_gap_below_threshold",
+      "paraphrase_instability",
+      "ordinal_inconsistency"
+    ],
+    "layer4_reasons": [
+      "score_inside_uncertainty_band",
+      "paraphrase_instability",
+      "positive_and_contrastive_conflict",
+      "neutral_control_dominates"
+    ],
+    "selection_rule": "Famílias de escore, limiares e abstenção serão escolhidos apenas no conjunto de desenvolvimento por validação cruzada aninhada por group_id e congelados antes do teste."
+  },
+  "revision_basis": {
+    "source": "nli-separability-analysis-v1 and nli-decision-search-v2",
+    "changes": [
+      "explicit author endorsement versus citation or condemnation",
+      "explicit identity-based targeting",
+      "explicit upper and lower severity boundaries for Layer 3",
+      "epistemic stance instead of external truth checking for factualization",
+      "role assignment made explicit for revictimization"
+    ],
+    "test_used": false
+  }
+}

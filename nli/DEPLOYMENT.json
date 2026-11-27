@@ -1,0 +1,38 @@
+{
+  "deployment_id": "radar-odio-nli-separated-v1",
+  "configured_on": "2026-10-31",
+  "status": "configured_and_smoke_tested",
+  "separation": {
+    "bert_directory": "../bert",
+    "nli_directory": ".",
+    "shared_python_environment": false,
+    "shared_model_artifacts": false,
+    "shared_output_table": false
+  },
+  "database": {
+    "source_table": "public.analise_bert_full",
+    "output_table": "public.analise_nli",
+    "eligibility": "status = 'ok' AND is_hate IS TRUE",
+    "eligible_records_at_smoke": 362403,
+    "smoke_records_layer3": 5,
+    "smoke_records_layer4": 5,
+    "smoke_errors_layer3": 0,
+    "smoke_errors_layer4": 0
+  },
+  "layer3": {
+    "protocol_id": "nli-c3-automation-macrof1-v15",
+    "model_sha256": "1f6e6f75e3e38f8025e35ae9c6134b2fcf682c7107c8c58dedbd81ce291f1a8d",
+    "configuration_sha256": "bfbbc449b0850fbdaa2a0229ac59074a3a4273d41e13c03e92c45812f171a214",
+    "status": "guarded_internal_use_only",
+    "automatic_output": "CANDIDATE_AUTO"
+  },
+  "layer4": {
+    "hypothesis_set_id": "nli-hypotheses-v2",
+    "model_id": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "revision": "8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c",
+    "status": "experimental_not_approved_for_full_automation"
+  },
+  "normalization": {
+    "bert_and_nli_byte_identical": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "protocol_id": "nli-c3-automation-macrof1-v15",
+  "status": "guarded_automation_requires_new_frozen_test",
+  "architecture": "four_cumulative_logits",
+  "backbone": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+  "resolved_revision": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+  "labels": [
+    "N1",
+    "N2",
+    "N3",
+    "N4",
+    "N5"
+  ],
+  "maximum_tokens": 384,
+  "dropout": 0.1,
+  "temperature": 1.0,
+  "confidence_threshold": 0.35,
+  "operational_policy": {
+    "auto_accept_labels": [
+      "N1",
+      "N2",
+      "N3"
+    ],
+    "always_review_labels": [
+      "N4",
+      "N5"
+    ],
+    "review_on_abstention": true,
+    "review_below_confidence": 0.35,
+    "full_automation_status": "prohibited_until_new_frozen_test_passes"
+  },
+  "test_accessed": false
+}

@@ -1,0 +1,11 @@
+# Radar Ódio v0.1 — dependências de produção
+# Pinadas para reproduzir o ambiente dos artefatos (transformers 5.x).
+torch>=2.4
+transformers>=5.17,<6
+tokenizers
+safetensors
+huggingface_hub
+numpy
+psycopg2-binary>=2.9
+tqdm
+python-dotenv

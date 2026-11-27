@@ -1,0 +1,8 @@
+torch>=2.2
+transformers>=4.45
+accelerate>=0.34
+huggingface_hub>=0.25
+sentencepiece>=0.2
+protobuf>=4.25
+safetensors>=0.4
+jupyterlab>=4

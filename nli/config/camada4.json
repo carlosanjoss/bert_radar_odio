@@ -1,0 +1,26 @@
+{
+  "layer": 4,
+  "task": "multilabel_binary_zero_shot",
+  "hypotheses": "hypotheses/hypotheses.json",
+  "hypothesis_set_id": "nli-hypotheses-v2",
+  "model_id": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+  "revision": "8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c",
+  "labels": ["authoritarianism", "dehumanization", "factualization", "social_dominance", "revictimization"],
+  "maximum_tokens": 512,
+  "aggregation": "max",
+  "positive_template_set": "p2",
+  "contrastive_penalty": 0.0,
+  "threshold": -0.2,
+  "uncertainty_band": 0.0,
+  "maximum_paraphrase_std": 0.15,
+  "deployment_status": "experimental_always_record_abstention",
+  "full_automation": false,
+  "validation_evidence": {
+    "split": "validation",
+    "records": 894,
+    "macro_f1": 0.2360386568044198,
+    "micro_f1": 0.2606158833063209,
+    "coverage": 0.5534675615212528,
+    "not_a_final_test": true
+  }
+}
